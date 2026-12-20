@@ -46,6 +46,7 @@ Working on a final report video? Use the [storytelling worksheet](./storytelling
 
 ### Final Projects from Previous Years of E155
 
+- [Fall 2026 Project Reports](./reports/2026/)
 - [Fall 2025 Project Reports](./reports/2025/)
 - [Fall 2024 Project Reports](./reports/2024/)
 - [Fall 2023 Project Reports](./reports/2023/)
