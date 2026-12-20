@@ -8,7 +8,6 @@ format:
 |  |  |
 |-------------------------|------------------------------------------|
 | **Project Title** | **Team Members** |
-|---|---|
 | [DigiKart](https://therealanig.github.io/E155-Project-Portfolio/) | [Anirudh Gupta](https://www.linkedin.com/in/anirudhgupta2/), [Thiven Anderson](https://www.linkedin.com/in/thiven-anderson-8b97b328b/) |
 | [Voice-Integrated Calculator](https://EduardoAmbrizLazo.github.io/voice-integrated-calculator/) | Eduardo Ambriz Lazo, Arthur Cary, Cheyenne Trujillo |
 | [Cowboy Duel: Infrared Quick-Draw Laser Tag](https://jgonzs.github.io/Microprocessor-Tag/) | [Joaquin Gonzalez-Salgado](https://www.linkedin.com/in/joaquin-e-gs/), [Ben Phung](https://github.com/bphung-01) |
