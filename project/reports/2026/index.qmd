@@ -19,7 +19,7 @@ format:
 | [Voice-Controlled Flappy Bird](https://flappy-birb.github.io/flappy_borb_website/) | [Huanhuan Huang](https://www.linkedin.com/in/huanhuan--huang/), [Joshua Ikehara](https://www.linkedin.com/in/joshua-ikehara/) |
 | [AVIPE: Adaptive Voice-Integrated Picture Ecosystem](https://gabealencar.github.io/AVIPEe155/) | [Gabe Alencar](https://www.linkedin.com/in/gabe-alencar/), [Katie Latvakoski](https://www.linkedin.com/in/katie-latvakoski-920224378) |
 | [IoT AI Computer Vision Robot](https://kendtu.github.io/E155-Final-Project-/writeup.html) | [Ivan Jimenez Pineda](https://www.linkedin.com/in/ivan-jimenez-pineda/), [Ken Tu](https://www.linkedin.com/in/kendtu/) |
-| [Suspicious Package: A Physical Bomb Defusal Game](https://enzokatzen.github.io/ENGR-155-Final-Project/) | Lily Anfang, Connor Jones, Enzo Katzen |
+| [Suspicious Package: A Physical Bomb Defusal Game](https://enzokatzen.github.io/ENGR-155-Final-Project/) | [Lily Anfang](https://www.linkedin.com/in/lily-anfang/), Connor Jones, Enzo Katzen |
 | [Chiikawa Just Dance](https://lsands5400.github.io/Chiikawa-Just-Dance-Website/) | [Lindsey Sands](https://www.linkedin.com/in/lindseyarsands/), [Tiffany Nguyen](https://www.linkedin.com/in/tifftien/) |
 | [Touchscreen to Character BNN](https://e155-final-project.github.io/final-project/final-report.html) | [Pierce Clark](https://www.linkedin.com/in/pierce-clark949/), [Haspard Murphy](https://www.linkedin.com/in/haspard-murphy-39893732b/) |
 | [Defuse The FSM](https://natalieko2024.github.io/DefuseTheFSM/) | Natalie Ko, [Rai Wandeler](https://www.linkedin.com/in/raiwandeler/) |
